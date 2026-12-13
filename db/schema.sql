@@ -81,7 +81,7 @@ CREATE TABLE rental (
     start_date     DATE         NOT NULL                             COMMENT '貸出開始日',
     due_date       DATE         NOT NULL                             COMMENT '返却予定日',
     purpose        VARCHAR(500) NOT NULL                             COMMENT '利用目的',
-    status         VARCHAR(20)  NOT NULL DEFAULT 'REQUESTED'         COMMENT '貸出状態（REQUESTED/APPROVED/REJECTED/CANCELED/RENTED/RETURNED）',
+    status         VARCHAR(20)  NOT NULL DEFAULT 'REQUESTED'         COMMENT '貸出状態（REQUESTED:申請中 / APPROVED:承認済 / REJECTED:却下 / CANCELED:取消 / RENTED:貸出中 / RETURNED:返却済）',
     reject_reason  VARCHAR(500)     NULL                             COMMENT '却下理由',
     processed_by   BIGINT           NULL                             COMMENT '承認・却下した管理者ID',
     processed_at   DATETIME         NULL                             COMMENT '承認・却下日時',
